@@ -1,0 +1,6 @@
+{
+  "name": "AutoClip Pro",
+  "description": "Pemotong video otomatis dengan deteksi scene, subtitle AI, rasio aspek 9:16/16:9/1:1, dan ekspor HD ke galeri.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

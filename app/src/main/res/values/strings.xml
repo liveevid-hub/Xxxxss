@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">AutoClip Pro</string>
+    <string name="tab_home">Beranda</string>
+    <string name="tab_settings">Pengaturan</string>
+    <string name="tab_history">Riwayat</string>
+    <string name="tab_profile">Profil</string>
+    <string name="notification_channel_name">Status Clip</string>
+    <string name="notification_channel_desc">Notifikasi saat video clip selesai dirender dan disimpan ke galeri.</string>
+    <string name="clip_saved_title">Clip berhasil disimpan ✅</string>
+    <string name="clip_saved_body">%1$s telah tersimpan ke galeri (%2$s).</string>
+    <string name="ai_requires_firebase_notice">Fitur AI memerlukan Firebase AI Logic — saat ini menampilkan contoh hasil simulasi. Anda dapat mengedit subtitle atau memakai backend lokal sendiri.</string>
+</resources>

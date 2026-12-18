@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <cache-path name="clips_cache" path="clips/" />
+    <cache-path name="thumbs_cache" path="thumbs/" />
+    <files-path name="clips_files" path="clips/" />
+</paths>
